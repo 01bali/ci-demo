@@ -4,7 +4,8 @@ WeatherAnalyzer::WeatherAnalyzer(WeatherService &weatherService)
     : m_weatherService(weatherService), m_weatherData{0.0, 0.0, false} {
 }
 
-WeatherData WeatherAnalyzer::getWeatherData(double latitude, double longitude) {
+WeatherData WeatherAnalyzer::getWeatherData(double latitude, double longitude)
+{
     m_weatherData = m_weatherService.getWeatherData(latitude, longitude);
     return m_weatherData;
 }
