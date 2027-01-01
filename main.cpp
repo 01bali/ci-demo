@@ -28,5 +28,7 @@ int main() {
     // weather.getWeatherData(latSunnyvale, lonSunnyvale);
     // presenter.displayWeather(weather.getWeatherInfo(), "Sunnyvale, California");
 
+    //Group G1 was here
+
     return 0;
 }
