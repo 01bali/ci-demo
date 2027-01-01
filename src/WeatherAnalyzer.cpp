@@ -4,8 +4,7 @@ WeatherAnalyzer::WeatherAnalyzer(WeatherService &weatherService)
     : m_weatherService(weatherService), m_weatherData{0.0, 0.0, false} {
 }
 
-WeatherData WeatherAnalyzer::getWeatherData(double latitude, double longitude)
-{
+WeatherData WeatherAnalyzer::getWeatherData(double latitude, double longitude) {
     m_weatherData = m_weatherService.getWeatherData(latitude, longitude);
     return m_weatherData;
 }
@@ -20,7 +19,7 @@ WeatherInfo WeatherAnalyzer::getWeatherInfo() const {
 }
 
 bool WeatherAnalyzer::isGoodForOutdoorActivities() const {
-    return m_weatherData.temperature > 15.0 && m_weatherData.windSpeed < 10.0;
+    return m_weatherData.temperature > 25.0 && m_weatherData.windSpeed < 10.0;
 }
 
 bool WeatherAnalyzer::isHighWindWarning() const {
